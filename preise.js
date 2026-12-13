@@ -13,7 +13,6 @@ export const articles = [
 
   { id: 'bier-radler', name: 'Bier & Radler', category: 'bier', price: 400, note: '0,33 l · Flasche' },
   { id: 'bier-alkoholfrei', name: 'Bier alkoholfrei', category: 'bier', price: 400, note: '0,33 l · Flasche' },
-  { id: 'radler-alkoholfrei', name: 'Radler alkoholfrei', category: 'bier', price: 100, note: '0,33 l · Flasche' },
 
   { id: 'gespritzter', name: 'Gespritzter', category: 'wein', price: 350, note: '0,25 l · Glas' },
   { id: 'prosecco', name: 'Prosecco', category: 'wein', price: 350, note: '0,1 l · Glas' },

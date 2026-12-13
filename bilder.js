@@ -64,17 +64,6 @@ export const art = {
       <path d="M47.5 70h4M68.5 70h4M47.5 80h4M68.5 80h4" stroke="#c79a45" stroke-width="2" stroke-linecap="round"/>`
   }),
 
-  'radler-alkoholfrei': bottle({
-    body: '#b9772f',
-    ink: '#4a2a12',
-    cap: '#9cb98a',
-    label: '#f8f0d4',
-    deco: '<path d="M56 36v50" stroke="#e0a45c" stroke-width="3" stroke-linecap="round" opacity=".8"/>',
-    onLabel: `<circle cx="60" cy="74.5" r="7" fill="#3f7d5a" opacity=".18"/>
-      <path d="M60 67.5v14M53 74.5h14" stroke="#2e5c3c" stroke-width="1.8" stroke-linecap="round"/>
-      <circle cx="60" cy="74.5" r="7" fill="none" stroke="#2e5c3c" stroke-width="2"/>`
-  }),
-
   gespritzter: `<svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
   ${shadow}
   <path d="M40 24h40l-5 30a15 15 0 0 1-30 0Z" fill="#f4f8f2" stroke="#24392c" stroke-width="3.2" stroke-linejoin="round"/>
