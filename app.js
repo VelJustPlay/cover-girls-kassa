@@ -1,5 +1,5 @@
-import { articles, categories } from './data.js';
-import { art, emptyArt, icons } from './art.js';
+import { articles, categories } from './preise.js';
+import { art, emptyArt, icons } from './bilder.js';
 
 const STORE_KEY = 'cover-girls-kassa';
 const euro = new Intl.NumberFormat('de-AT', { style: 'currency', currency: 'EUR' });

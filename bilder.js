@@ -42,13 +42,14 @@ export const art = {
       <path d="M48 80c4 3.4 7-2.6 11 0s7 3.4 11 0" stroke="#fffaf0" stroke-width="2.2" fill="none" stroke-linecap="round" opacity=".8"/>`
   }),
 
-  bier: bottle({
-    body: '#7b4a26',
+  'bier-radler': bottle({
+    body: '#8a5a2b',
     ink: '#2a1a10',
     cap: '#d9a441',
     label: '#f6ead2',
-    deco: '<path d="M56 36v50" stroke="#a06a3b" stroke-width="3" stroke-linecap="round" opacity=".75"/>',
+    deco: '<path d="M56 36v50" stroke="#b07a44" stroke-width="3" stroke-linecap="round" opacity=".8"/>',
     onLabel: `<path d="M60 66l5.5 8-5.5 8-5.5-8Z" fill="#2e5c3c"/>
+      <circle cx="67" cy="79" r="4.4" fill="#f4d36b" stroke="#b58a24" stroke-width="1.3"/>
       <path d="M47.5 70h4M68.5 70h4M47.5 80h4M68.5 80h4" stroke="#c79a45" stroke-width="2" stroke-linecap="round"/>`
   }),
 
@@ -61,16 +62,6 @@ export const art = {
     onLabel: `<circle cx="60" cy="74.5" r="7" fill="none" stroke="#2e5c3c" stroke-width="2.4"/>
       <path d="M60 67.5v14" stroke="#2e5c3c" stroke-width="1.6"/>
       <path d="M47.5 70h4M68.5 70h4M47.5 80h4M68.5 80h4" stroke="#c79a45" stroke-width="2" stroke-linecap="round"/>`
-  }),
-
-  radler: bottle({
-    body: '#b9772f',
-    ink: '#4a2a12',
-    cap: '#d9a441',
-    label: '#f8f0d4',
-    deco: '<path d="M56 36v50" stroke="#e0a45c" stroke-width="3" stroke-linecap="round" opacity=".8"/>',
-    onLabel: `<circle cx="60" cy="74.5" r="7" fill="#f4d36b" stroke="#b58a24" stroke-width="1.6"/>
-      <path d="M60 67.5v14M53 74.5h14M55 69.5l10 10M65 69.5l-10 10" stroke="#d1a63a" stroke-width="1.1"/>`
   }),
 
   'radler-alkoholfrei': bottle({
@@ -113,16 +104,20 @@ export const art = {
 
   brezen: `<svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
   ${shadow}
-  <path d="M60 44c-6-9-19-11-26-3s-3 21 8 25c8 3 15-1 18 3 3-4 10 0 18-3 11-4 15-17 8-25s-20-6-26 3Z" fill="none" stroke="#b5762f" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M60 44c0 9-5 15-5 22 0 7 2.5 10 5 10s5-3 5-10-5-13-5-22" fill="none" stroke="#b5762f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M52 45c-3-5-9-7-13-3s-2 11 4 13" fill="none" stroke="#ce9145" stroke-width="3.4" stroke-linecap="round" opacity=".85"/>
-  <path d="M68 45c3-5 9-7 13-3s2 11-4 13" fill="none" stroke="#ce9145" stroke-width="3.4" stroke-linecap="round" opacity=".85"/>
+  <g transform="translate(12 16) scale(4)" fill="none" stroke="#b5762f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m20 19-6.5-6.5A4.9 4.9 0 0 1 12 9a5 5 0 0 1 10 0A10 10 0 0 1 2 9a5 5 0 1 1 10 0c0 1.4-.6 2.6-1.5 3.5L4 19"/>
+  </g>
+  <g transform="translate(12 16) scale(4)" fill="none" stroke="#d09a56" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+    <path d="m20 19-6.5-6.5A4.9 4.9 0 0 1 12 9a5 5 0 0 1 10 0A10 10 0 0 1 2 9a5 5 0 1 1 10 0c0 1.4-.6 2.6-1.5 3.5L4 19"/>
+  </g>
   <g fill="#f7ecd6">
-    <circle cx="43" cy="51" r="1.5"/>
-    <circle cx="52" cy="40" r="1.4"/>
-    <circle cx="69" cy="42" r="1.4"/>
-    <circle cx="78" cy="53" r="1.5"/>
-    <circle cx="60" cy="68" r="1.4"/>
+    <circle cx="40" cy="38" r="2"/>
+    <circle cx="80" cy="38" r="2"/>
+    <circle cx="60" cy="28" r="1.9"/>
+    <circle cx="30" cy="58" r="1.8"/>
+    <circle cx="90" cy="58" r="1.8"/>
+    <circle cx="46" cy="82" r="1.9"/>
+    <circle cx="74" cy="82" r="1.9"/>
   </g>
 </svg>`,
 
