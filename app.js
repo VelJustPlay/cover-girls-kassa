@@ -1,4 +1,4 @@
-import { articles, categories } from './preise.js';
+import { articles, categories } from './preise.js?v=4';
 import { art, emptyArt, icons } from './bilder.js';
 
 const STORE_KEY = 'cover-girls-kassa';
