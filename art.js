@@ -32,27 +32,7 @@ export const art = {
     onLabel: labelGoldLine + labelWave
   }),
 
-  orangenkeli: bottle({
-    body: '#f4a63a',
-    ink: '#7c4210',
-    cap: '#d9772b',
-    label: '#fffaf0',
-    deco: '<path d="M56 36v50" stroke="#ffd9a0" stroke-width="3" stroke-linecap="round" opacity=".8"/>',
-    onLabel: `<circle cx="60" cy="74" r="7.5" fill="#f2b24a" stroke="#a86a1c" stroke-width="1.6"/>
-      <path d="M60 67v14M53.5 74h13M55.5 69.5l9 9M64.5 69.5l-9 9" stroke="#e09a37" stroke-width="1.1"/>`
-  }),
-
-  apfelsaft: bottle({
-    body: '#e3c060',
-    ink: '#6e5214',
-    cap: '#6f8a4c',
-    label: '#fff8e8',
-    deco: '<path d="M56 36v50" stroke="#fbe9a8" stroke-width="3" stroke-linecap="round" opacity=".85"/>',
-    onLabel: `<path d="M60 80c-5.5-2.4-8.5-6.4-8.5-10.2 0-3 2-5.2 5.2-5.2 1.4 0 2.6.5 3.3 1.3.7-.8 1.9-1.3 3.3-1.3 3.2 0 5.2 2.2 5.2 5.2C68.5 73.6 65.5 77.6 60 80Z" fill="#3f7d5a"/>
-      <path d="M60 66c-.4-2 1-3.6 2.8-4" stroke="#3f7d5a" stroke-width="1.8" fill="none" stroke-linecap="round"/>`
-  }),
-
-  cola: bottle({
+  'soft-drinks': bottle({
     body: '#5b2c1e',
     ink: '#2a1310',
     cap: '#b03a35',
@@ -60,17 +40,6 @@ export const art = {
     deco: '<path d="M56 36v50" stroke="#a0603f" stroke-width="3" stroke-linecap="round" opacity=".7"/>',
     onLabel: `<path d="M48 69c4 3.4 7-2.6 11 0s7 3.4 11 0" stroke="#fffaf0" stroke-width="2.6" fill="none" stroke-linecap="round"/>
       <path d="M48 80c4 3.4 7-2.6 11 0s7 3.4 11 0" stroke="#fffaf0" stroke-width="2.2" fill="none" stroke-linecap="round" opacity=".8"/>`
-  }),
-
-  'cola-zero': bottle({
-    body: '#3a332f',
-    ink: '#151110',
-    cap: '#cfcac0',
-    label: '#f2efe8',
-    deco: '<path d="M56 36v50" stroke="#6b625c" stroke-width="3" stroke-linecap="round" opacity=".8"/>',
-    onLabel: `<path d="M43 70h34v4.5H43Z" fill="#1f1c1a"/>
-      <circle cx="60" cy="78.5" r="3.4" fill="#b03a35"/>
-      <path d="M48 65.5h24" stroke="#1f1c1a" stroke-width="2.2" stroke-linecap="round"/>`
   }),
 
   bier: bottle({
@@ -164,7 +133,7 @@ export const art = {
   <path d="M42 58h12M41 68h20M43 78h9" stroke="#c7bfa8" stroke-width="3" stroke-linecap="round"/>
   <path d="M83 34c6 4 9 10 9 16" stroke="#d9a441" stroke-width="2.6" fill="none" stroke-linecap="round"/>
   ${sparkle(88, 26, 4.5, '#d9a441')}
-  </svg>`
+</svg>`
 };
 
 export const emptyArt = art.empty;
