@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cover Girls Kassa · It’s Christmas</title>
+  <meta name="description" content="Kassa für The Cover Girls – It’s Christmas: Artikel antippen, Summe rechnen, Barzahlung und Rückgeld.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>html,body{background:#000;color:#e6e5e1}</style>
+  <link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+  <a class="skip-link" href="#katalog">Zum Katalog</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1>Cover Girls <span class="tag">Kassa</span></h1>
+        <p class="brand-sub">The Cover Girls · It’s Christmas</p>
+      </div>
+      <button class="info-btn" id="listBtn" type="button" aria-haspopup="dialog">Preisliste</button>
+    </div>
+  </header>
+
+  <main class="layout" id="katalog">
+    <section class="catalog" aria-labelledby="catalogTitle">
+      <div class="catalog-head">
+        <h2 id="catalogTitle">Artikel</h2>
+        <p class="catalog-hint">Antippen, um ihn auf den Bon zu legen.</p>
+      </div>
+
+      <div class="tabs" id="tabs" aria-label="Kategorien"></div>
+
+      <div class="grid" id="grid"></div>
+
+      <p class="catalog-note">
+        Alle Getränke gibt es auch alkoholfrei. Gläser bitte am Stand zurückgeben.
+      </p>
+    </section>
+
+    <aside class="bon" id="bon" aria-labelledby="bonTitle">
+      <header class="bon-head">
+        <div class="bon-title">
+          <h2 id="bonTitle">Bon</h2>
+          <span class="bon-no" id="bonNo">Nr. 0001</span>
+        </div>
+        <button class="link-btn" id="clearBtn" type="button" disabled>Leeren</button>
+      </header>
+
+      <div class="bon-body" id="cartItems"></div>
+
+      <footer class="bon-foot">
+        <dl class="totals">
+          <div class="total-row">
+            <dt>Artikel</dt>
+            <dd id="itemCount">0</dd>
+          </div>
+          <div class="total-row grand">
+            <dt>Gesamt</dt>
+            <dd id="grandTotal">€ 0,00</dd>
+          </div>
+        </dl>
+        <button class="checkout" id="checkoutBtn" type="button" disabled>
+          <span>Abschließen</span>
+          <span class="checkout-amt" id="checkoutAmt">€ 0,00</span>
+        </button>
+        <p class="bon-note">Barzahlung. Preise laut Preisliste.</p>
+      </footer>
+    </aside>
+  </main>
+
+  <div class="mobile-bar" id="mobileBar">
+    <div class="mobile-total">
+      <span>Gesamt</span>
+      <strong id="mobileTotal">€ 0,00</strong>
+    </div>
+    <button class="mobile-checkout" id="mobileCheckout" type="button" disabled>Abschließen</button>
+  </div>
+
+  <dialog class="dialog pay-dialog" id="payDialog" aria-labelledby="payTitle">
+    <header class="dialog-head">
+      <h2 id="payTitle">Zahlung</h2>
+      <button class="close-btn" type="button" data-close="payDialog" aria-label="Zahlung schließen">×</button>
+    </header>
+
+    <div class="pay-body">
+      <div class="due">
+        <p class="due-label">Zu zahlen</p>
+        <p class="due-amount" id="payTotal">€ 0,00</p>
+        <p class="due-meta" id="payMeta"></p>
+      </div>
+
+      <div class="quick">
+        <p class="quick-label">Schnellwahl</p>
+        <div class="quick-grid" id="quickCash"></div>
+      </div>
+
+      <div class="given-row">
+        <span>Gegeben</span>
+        <strong id="givenValue">€ 0,00</strong>
+      </div>
+
+      <div class="change-row" id="changeBox">
+        <span id="changeLabel">Rückgeld</span>
+        <strong id="changeValue">€ 0,00</strong>
+      </div>
+
+      <div class="keypad" id="keypad">
+        <button class="key" type="button" data-key="1">1</button>
+        <button class="key" type="button" data-key="2">2</button>
+        <button class="key" type="button" data-key="3">3</button>
+        <button class="key" type="button" data-key="4">4</button>
+        <button class="key" type="button" data-key="5">5</button>
+        <button class="key" type="button" data-key="6">6</button>
+        <button class="key" type="button" data-key="7">7</button>
+        <button class="key" type="button" data-key="8">8</button>
+        <button class="key" type="button" data-key="9">9</button>
+        <button class="key" type="button" data-key=",">,</button>
+        <button class="key" type="button" data-key="0">0</button>
+        <button class="key key-back" type="button" data-key="back" aria-label="Letzte Ziffer löschen">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+            <path d="M9 5h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6-7 6-7z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M11 9.5l5 5M16 9.5l-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <button class="finish" id="finishBtn" type="button" disabled>Fertig</button>
+      <p class="pay-hint" id="payHint">Betrag eingeben oder Schnellwahl tippen.</p>
+    </div>
+  </dialog>
+
+  <dialog class="dialog done-dialog" id="doneDialog" aria-labelledby="doneTitle">
+    <p class="done-no" id="doneNo">Nr. 0001</p>
+    <div class="done-check" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="30" height="30" fill="none">
+        <path d="M7 16.5l6 6L25 9.5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <h2 id="doneTitle">Fertig!</h2>
+    <p class="done-sub" id="doneSub"></p>
+
+    <ul class="done-items" id="doneItems"></ul>
+
+    <div class="done-change">
+      <span id="doneChangeLabel">Rückgeld</span>
+      <strong id="doneChange">€ 0,00</strong>
+    </div>
+
+    <dl class="done-meta">
+      <div><dt>Gesamt</dt><dd id="doneTotal">€ 0,00</dd></div>
+      <div><dt>Gegeben</dt><dd id="doneGiven">€ 0,00</dd></div>
+    </dl>
+
+    <button class="finish" id="newSaleBtn" type="button">Neuer Verkauf</button>
+  </dialog>
+
+  <dialog class="dialog info-dialog" id="listDialog" aria-labelledby="listTitle">
+    <header class="dialog-head">
+      <h2 id="listTitle">Preisliste</h2>
+      <button class="close-btn" type="button" data-close="listDialog" aria-label="Preisliste schließen">×</button>
+    </header>
+
+    <div class="info-body">
+      <ul class="price-list" id="priceList"></ul>
+      <p class="info-note">
+        Alle Preise in Euro. Änderungen vorbehalten.
+      </p>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <p class="sr-only" id="live" aria-live="polite"></p>
+
+  <script type="module" src="app.js?v=1"></script>
+</body>
+</html>
